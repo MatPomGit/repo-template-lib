@@ -41,6 +41,8 @@ jobs:
           python-version: '3.11'
       - name: Validate scaffold
         run: python scripts/validate_repository.py --phase scaffold
+      - name: Report roadmap maturity
+        run: python scripts/roadmap_progress.py
       - name: Check documentation budgets
         run: python scripts/validate_documentation.py
       - name: Check isolated public Pages

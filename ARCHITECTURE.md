@@ -17,3 +17,7 @@ Pełne kontrakty i macierz środowisk opisano w `docs/` i `config/component.json
 Po powstaniu kodu opisz **realne** moduły, publiczne API, wersje ABI, granice I/O i adaptery w [components](docs/architecture/components.md), [data-flow](docs/architecture/data-flow.md) i [distribution](docs/architecture/distribution.md). [ADR](docs/adr/README.md) zapisują uzasadnienia decyzji, a [model zagrożeń](docs/security/threat-model.md) rzeczywiste ryzyka i dowody ich kontroli.
 
 Publikacja dokumentacji jako GitHub Pages korzysta **wyłącznie** z `site/`, nigdy z `docs/` ([polityka](docs/pages.md)). Brak wdrożonej funkcji oznacza stan `NOT_IMPLEMENTED`, a nie domyślny `PASS`.
+
+## Minimalny opis docelowy
+
+Utrzymuj zwięzły opis celu i granic, tabelę rzeczywistych modułów z lokalizacją w `src/`, publiczne API i zależności, prosty diagram przepływu (tekst lub Mermaid), obsługiwane środowiska, dystrybucję i ograniczenia. Rozdziel plan od implementacji i odsyłaj do szczegółów w `docs/architecture/` oraz ADR. Przy zmianie architektury aktualizuj dokument w tym samym PR i wskazuj testy weryfikujące kontrakty. Nie twórz abstrakcji ani warstw bez potrzeby. Limit: 12 000 znaków Unicode.

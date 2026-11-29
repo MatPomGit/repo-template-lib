@@ -32,3 +32,7 @@ Zobacz [audyt szablonu z 2026-11-19](reviews/2026-11-19-template-audit.md) i pla
 ## Architektura i bezpieczeństwo
 
 [Architektura](ARCHITECTURE.md), [ADR](docs/adr/README.md), [model zagrożeń](docs/security/threat-model.md), [łańcuch dostaw](docs/security/supply-chain.md), [zarządzanie](GOVERNANCE.md) i [limity dokumentacji](docs/documentation.md). Publiczna dokumentacja API korzysta tylko z `site/` ([Pages](docs/pages.md)); `docs/` pozostaje wewnętrzne. [Wydania LIB](docs/releases.md) wymagają osobnej autoryzacji.
+
+## Rozwój
+
+[ROADMAP.md](ROADMAP.md): kryteria M0–M7; zadania: GitHub Issues; wydania: Milestones. Raport: `python scripts/roadmap_progress.py`.

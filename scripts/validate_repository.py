@@ -13,10 +13,12 @@ from pathlib import Path
 # Direct execution and isolated test imports resolve helper modules alike.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from validate_documentation import check_documentation
+from roadmap_progress import check_roadmap
 from validate_pages import check_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = (
+    "ROADMAP.md", "scripts/roadmap_progress.py", "tests/test_roadmap.py",
     "README.md", "AGENTS.md", "ARCHITECTURE.md", "PROJECT_STATE.yaml",
     "SECURITY.md", "CODE_OF_CONDUCT.md", "GOVERNANCE.md", "SUPPORT.md",
     ".github/AGENT_WORKFLOW.md", "LICENSE", "CITATION.cff",
@@ -130,6 +132,7 @@ def check(root=ROOT, phase="scaffold"):
             errors.append("MISSING: " + rel)
     if errors:
         return errors
+    errors.extend(check_roadmap(root))
     errors.extend(check_documentation(root))
     errors.extend(check_pages(root))
     if (root / "CONTRIBUTING.md").exists():
