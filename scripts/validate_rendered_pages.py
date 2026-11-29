@@ -76,7 +76,7 @@ SENSITIVE = {"docs", "profiles", "contracts", "config", "research", "data",
              "manuscripts", "results", "equipment", "private", "raw", "secrets"}
 INTERNAL = re.compile(
     r"(?i)(?:\.\./docs/|/\.github/|/AGENTS\.md|/CONTRIBUTING\.md|"
-    r"/research/|/private/|/docs/profiles/|file://)"
+    r"/research/|/private/|/profiles/|file://)"
 )
 
 

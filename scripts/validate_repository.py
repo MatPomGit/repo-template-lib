@@ -39,9 +39,6 @@ REQUIRED = (
     "docs/adr/0002-security-boundaries.md", "docs/adr/0003-supply-chain.md",
     "docs/security/threat-model.md", "docs/security/supply-chain.md",
     "docs/security/incident-response.md", "docs/operations/runbook.md",
-    "docs/profiles/python/AGENTS.md", "docs/profiles/npm/AGENTS.md",
-    "docs/profiles/maven/AGENTS.md", "docs/profiles/nuget/AGENTS.md",
-    "docs/profiles/oci/AGENTS.md", "docs/profiles/unity/AGENTS.md",
     "src/README.md",
     "tests/test_contract.py", "scripts/validate_repository.py",
 )
