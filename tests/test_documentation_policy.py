@@ -21,6 +21,15 @@ class DocumentationPolicyTests(unittest.TestCase):
             ".git", ".venv", "__pycache__", "build", "outputs"))
         return destination
 
+    def test_root_and_source_markdown_limits(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self.fixture(Path(tmp) / "fixture")
+            for rel in ("EXTRA.md", "src/extra.md", "scripts/extra.md", "tests/extra.md", ".github/extra.md"):
+                (root / rel).write_text("x" * 10001, encoding="utf-8")
+            errors = validator.check_documentation(root)
+            for rel in ("EXTRA.md", "src/extra.md", "scripts/extra.md", "tests/extra.md", ".github/extra.md"):
+                self.assertTrue(any("DOC LENGTH EXCEEDED: " + rel in e for e in errors), rel)
+
     def test_scaffold_budgets_pass(self):
         self.assertEqual([], validator.check_documentation(ROOT))
 

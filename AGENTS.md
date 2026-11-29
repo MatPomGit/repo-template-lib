@@ -51,9 +51,12 @@ Prywatne repozytorium **nie gwarantuje prywatnej witryny**. Zweryfikuj ustawieni
 
 Preferuj minimalne API, intuicyjną obsługę i proste wartości domyślne. Nie dodawaj frameworków, zależności ani konfiguracji bez mierzalnej potrzeby. SemVer jest obowiązkowy dla każdego komponentu; testy odczytują bieżącą wersję z kanonicznego manifestu i sprawdzają format, spójność i zachowanie zamiast stałego numeru wydania. Stałe wartości w izolowanych fixture negatywnych i pinach reprodukcyjnych są dopuszczalne. Apache-2.0 obejmuje własne materiały szablonu; zachowaj prawa osób trzecich i osobną bramkę wydania.
 
-## Struktura KISS
-Twórz katalogi wyłącznie dla rzeczywistych artefaktów. Kod: `src/`, testy: `tests/`, skrypty: `scripts/`, konfiguracja i kontrakty: `config/`, dokumentacja i profile: `docs/`, źródła witryny: `site/`, wynik: `build/site/` (ignorowany). Nie twórz pustych katalogów ani osobnych archiwów audytów. Zachowuj tylko potrzebne profile w projektach pochodnych.
+## Struktura, architektura i postęp
 
-## Postęp i dojrzałość
+Zachowaj `src/`, `tests/`, `scripts/`, `docs/`, `site/` i `.github/`; kod produkcyjny umieszczaj w src, testy w tests, narzędzia pomocnicze w scripts, dokumentację techniczną w docs, wyłącznie zatwierdzone materiały publiczne w site. Konfigurację przechowuj w config, bez powielania i pustych katalogów. Nie twórz BACKLOG.md, TODO.md ani CONTRIBUTING.md.
 
-Czytaj `ROADMAP.md` przed wyborem zadania. Kryteria M0–M7 zaznaczaj wyłącznie z dowodem. Zadania: GitHub Issues/Milestones. Uruchom `python scripts/roadmap_progress.py`. Nie zapisuj procentów ręcznie ani nie wyprowadzaj SemVer z etapu M. Nie twórz BACKLOG.md/TODO.md. `PROJECT_STATE.yaml` pozostaje stanem operacyjnym.
+Przed zadaniem przeczytaj README.md, ARCHITECTURE.md, ROADMAP.md i PROJECT_STATE.yaml. Wybierz istniejące Issue/PR według najwcześniejszego nieukończonego etapu M0–M7, z uwzględnieniem pilnych usterek i zależności. Nie twórz nowych zadań, jeśli istnieją równoważne. ROADMAP zawiera kryteria, Issues zadania, Milestones wydania, PROJECT_STATE stan operacyjny, CHANGELOG zmiany użytkowe.
+
+Aktualizuj ARCHITECTURE.md w tym samym PR co zmiana granic, modułów, zależności, interfejsów lub przepływu danych; szczegóły pozostaw w docs/architecture i uzasadnienia w ADR. Rozróżniaj stan wdrożony i planowany. Aktualizuj README przy zmianie użytkowej, CHANGELOG pod Unreleased, kontrakty i dokumentację wraz z kodem. Zachowaj SemVer niezależny od M; testy nie mogą utrwalać bieżącego numeru wersji.
+
+Zaznacz kryterium ROADMAP dopiero po weryfikacji z odnośnikiem do rzeczywistego dowodu (Issue, PR, commit lub CI); po utracie ważności cofnij zaznaczenie. Nie wpisuj procentów ręcznie. Przed zakończeniem uruchom `python scripts/roadmap_progress.py`, `python scripts/validate_documentation.py`, walidator scaffold i adekwatne testy. Respektuj limity Unicode z config/documentation-policy.json; skracaj powtórzenia, nie zwiększaj limitów automatycznie. Nigdy nie skracaj wymaganych tekstów prawnych.
