@@ -46,3 +46,7 @@ Wydanie wymaga rzeczywistych testów clean-install, audytu zależności przechod
 Prywatne repozytorium **nie gwarantuje prywatnej witryny**. Zweryfikuj ustawienia Pages, rzeczywistą widoczność, wyjściowy HTML, grafikę i metadane. Nie wybieraj `Deploy from a branch` z `main:/docs` ani root. Publikacja wymaga odrębnej zgody; brak automatycznego deploymentu na merge.
 
 `ARCHITECTURE.md` zawiera kanoniczny przegląd, `docs/architecture/` faktyczne szczegóły, `docs/adr/` decyzje, `SECURITY.md` kanał zgłoszeń, a `GOVERNANCE.md` odpowiedzialność. Dokumenty aktualizuj wraz z wdrożonym kodem; przestrzegaj [standardu i limitów](docs/documentation.md) przez `python scripts/validate_documentation.py`. Nie wpisuj planów jako dowodów wykonania.
+
+## KISS i SemVer
+
+Preferuj minimalne API, intuicyjną obsługę i proste wartości domyślne. Nie dodawaj frameworków, zależności ani konfiguracji bez mierzalnej potrzeby. SemVer jest obowiązkowy dla każdego komponentu; testy odczytują bieżącą wersję z kanonicznego manifestu i sprawdzają format, spójność i zachowanie zamiast stałego numeru wydania. Stałe wartości w izolowanych fixture negatywnych i pinach reprodukcyjnych są dopuszczalne. Apache-2.0 obejmuje własne materiały szablonu; zachowaj prawa osób trzecich i osobną bramkę wydania.

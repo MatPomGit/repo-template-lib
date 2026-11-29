@@ -25,3 +25,7 @@ Dla repozytoriów publicznych dopuszcza się GitHub-hosted runners (np. `ubuntu-
 Przygotuj stronę wyłącznie z zatwierdzonego `pages/` zgodnie z [polityką Pages](docs/pages.md). Opisuj tylko zaimplementowane i przetestowane symbole API, przykłady instalacji i kompatybilność. Kontroluj zasoby źródłowe i końcowy `site/`, a przy repo prywatnym rzeczywistą widoczność Pages. Wykonaj `python scripts/validate_rendered_pages.py --strict` po `mkdocs build --strict`.
 
 Wydanie biblioteki wymaga [bramek R0–R4](docs/releases.md), wersji SemVer niezależnej od `template_version`, zamrożonego kontraktu, clean install z faktycznego pakietu i sprawdzenia odbiorców. Dla profili Python/npm/Maven/NuGet/Unity UPM/OCI stosuj tylko odpowiadający rzeczywistemu wdrożeniu kanał. Oddziel GitHub Release, registry i Pages. Nie dopisuj fikcyjnych atestacji ani raportów. Brak egzekwowanego CI/review pozostawia `HOLD`; bez dodatkowych kosztów i automatycznego deploymentu.
+
+## Domyślna licencja i prostota
+
+Materiały własne szablonu są licencjonowane na Apache-2.0. W repozytorium potomnym zweryfikuj prawa do nowych treści, zachowaj NOTICE i licencje osób trzecich; nie traktuj licencji kodu jako licencji danych, modeli ani kwestionariuszy. Stosuj KISS i SemVer; testy porównują metadane dynamicznie. Bramka wydania pozostaje zamknięta do czasu rzeczywistej weryfikacji.
