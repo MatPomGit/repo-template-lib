@@ -48,23 +48,16 @@ Zaznacz `[x]` wyłącznie po potwierdzeniu kryterium, dodając na końcu ` | evi
 
 ## Najbliższe pakiety prac
 
-**Wersja planu:** 1.0.0 · **Data:** 2026-12-03 · **Priorytet:** SZABLON (standard po pilotażu)
-**Szacunek:** 1–2 po pilotażu PR do odbioru zaplanowanego zakresu. To liczba pakietów pracy, nie procent gotowości ani gwarancja wydania.
+**Wersja planu:** 1.1.0 · **Data:** 2026-12-03 · **Priorytet:** SZABLON (po pilotażu)
 
-### Punkt wyjścia
+### Stan i dowody
 
-Repozytorium wzorcowe, nie biblioteka. Ma `ROADMAP.md`, walidator postępu i walidatory szkieletu/dokumentacji.
+Gotowość techniczna biblioteki i dowód po stronie odbiorcy to osobne etapy.
 
-Wersja źródłowa zapisana w metadanych: `0.1.0`.
+### Następny pakiet prac
 
-Źródła: [main a4882dba19](https://github.com/MatPomGit/repo-template-lib/commit/a4882dba1962048b4664127dc4010d2d58a918e3) · [README](https://github.com/MatPomGit/repo-template-lib/blob/a4882dba1962048b4664127dc4010d2d58a918e3/README.md) · [PROJECT_STATE.yaml](https://github.com/MatPomGit/repo-template-lib/blob/a4882dba1962048b4664127dc4010d2d58a918e3/PROJECT_STATE.yaml).
+Przy kryterium odbiorcy podać oba repozytoria, oba SHA, rodzaj testu i dowód. Rozróżniać plan, użycie w kodzie, CI odbiorcy, pomiar sprzętowy i dowód naukowy. Zachować obecne progi i format kryteriów; nie tworzyć nowego rejestru.
 
-### Kolejność realizacji
+### Kryterium odbioru
 
-1. **Rola wzorcowa.** Po pilotażu na dwóch bibliotekach porównać, które kroki rzeczywiście się powtarzają. Ujednolicić tylko wypełnianie metadanych i kryteria odbioru.
-2. **Weryfikacja.** Przetestować na dwóch tymczasowych instancjach: pusty szkielet i instalowalna biblioteka. Walidator nie może traktować placeholderów ani zielonego scaffold CI jako gotowego pakietu.
-3. **Odbiór i dalszy zakres.** Aktualizować inne repozytoria przy ich najbliższym zadaniu. Bez masowej migracji i bez przymusowego przenoszenia istniejących `docs/roadmap.md`.
-
-### Kryterium zamknięcia
-
-Walidatory obu instancji przechodzą i rozróżniają szkielet od działającego pakietu. Brak masowych zmian w istniejących repozytoriach.
+Przejście do kolejnego etapu wymaga dowodu spełnienia warunków z istniejącej listy kryteriów.
